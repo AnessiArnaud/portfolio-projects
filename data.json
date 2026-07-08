@@ -1,0 +1,31 @@
+{
+	"description": "My hobby projects, most of them are Next.js apps deployed to Vercel.",
+	"githubUsername": "octocat",
+	"avatarUrl": "",
+	"displayName": "",
+	"email": "",
+	"contacts": [
+		{
+			"provider": "youtube",
+			"url": "https://youtube.com/@example",
+			"label": "YouTube",
+			"handle": "@example"
+		}
+	],
+	"projects": {
+		"blacklist": [],
+		"heroNames": [],
+		"custom": [
+			{
+				"name": "Custom Example Project",
+				"description": "A placeholder project to show how to add manual projects.",
+				"homepage": "https://example.com",
+				"html_url": "https://example.com",
+				"created_at": "2024-01-01T00:00:00Z",
+				"updated_at": "2024-01-01T00:00:00Z",
+				"stargazers_count": 42,
+				"isHero": false
+			}
+		]
+	}
+}
